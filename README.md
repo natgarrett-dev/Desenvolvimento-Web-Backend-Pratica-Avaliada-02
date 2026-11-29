@@ -32,8 +32,3 @@ Fluxo JWT: `POST /auth/register` → `POST /auth/login` (form: username/password
 usar `Authorization: Bearer <token>` em `POST /products`.
 
 Defina a chave em produção: `export SECRET_KEY=$(openssl rand -hex 32)`.
-
-## Nota sobre uso de IA (exigida no enunciado)
-Usei o Claude (Anthropic) como apoio para estruturar o projeto e gerar um primeiro rascunho do código.
-Revisei, executei os testes (19 testes pytest passando) e estudei cada parte antes de submeter.
-Link da conversa: **<COLE AQUI O LINK COMPARTILHADO DA CONVERSA>**
